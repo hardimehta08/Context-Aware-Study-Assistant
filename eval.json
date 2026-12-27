@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Why did Alice put the empty jar back into a cupboard instead of dropping it?",
+    "expected_source": "Alice and the Wonderland",
+    "expected_phrase": "fear of killing somebody underneath"
+  },
+  {
+    "question": "What exact label was written on the jar Alice grabbed while falling?",
+    "expected_source": "Alice and the Wonderland",
+    "expected_phrase": "ORANGE MARMALADE"
+  },
+  {
+    "question": "How did Holmes figure out the owner of the pipe was left-handed?",
+    "expected_source": "The Yellow Face",
+    "expected_phrase": "charred all down one side"
+  },
+  {
+    "question": "What specific tobacco blend was inside the visitor's pipe?",
+    "expected_source": "The Yellow Face",
+    "expected_phrase": "Grosvenor mixture"
+  },
+  {
+    "question": "What single word did Holmes tell Watson to whisper if he ever got over-confident?",
+    "expected_source": "The Yellow Face",
+    "expected_phrase": "Norbury"
+  },
+  {
+    "question": "Why didn't the dog bark when someone took Silver Blaze out of the stable at night?",
+    "expected_source": "Silver Blaze",
+    "expected_phrase": "someone whom the dog knew well"
+  },
+  {
+    "question": "What dish was used to hide the taste of powdered opium given to Ned Hunter?",
+    "expected_source": "Silver Blaze",
+    "expected_phrase": "curried mutton"
+  },
+  {
+    "question": "How fast was the train traveling when Holmes calculated the speed from telegraph posts?",
+    "expected_source": "Silver Blaze",
+    "expected_phrase": "fifty-three and a half miles an hour"
+  },
+  {
+    "question": "How did Hall Pycroft realize that Arthur Pinner and Harry Pinner were the same person?",
+    "expected_source": "The Stock-Brokers Clerk",
+    "expected_phrase": "tooth had been very badly stuffed with gold"
+  },
+  {
+    "question": "What was the exact street address in Birmingham given for the fake hardware company?",
+    "expected_source": "The Stock-Brokers Clerk",
+    "expected_phrase": "126b Corporation Street"
+  }
+]
